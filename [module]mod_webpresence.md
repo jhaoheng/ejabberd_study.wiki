@@ -1,0 +1,1 @@
+https://github.com/processone/ejabberd-contrib/tree/master/mod_webpresence
