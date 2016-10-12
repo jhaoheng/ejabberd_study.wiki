@@ -1,1 +1,18 @@
-Welcome to the ejabberd_test wiki!
+## ENV
+
+- osx 10.11
+
+## DL version
+
+<https://www.process-one.net/en/ejabberd/downloads/>
+
+## module
+
+- update module spec : `ejabberdctl modules_update_specs`
+- list module : `ejabberdctl modules_available`
+- install module : `ejabberdctl module_install <module>`
+- check installed : `ejabberdctl modules_installed`
+
+## check user resource
+
+- `ejabberdctl user_resources [user@vhost] [vhost]`
