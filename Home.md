@@ -15,4 +15,6 @@
 
 ## check user resource
 
-- `ejabberdctl user_resources [user@vhost] [vhost]`
+- `ejabberdctl user_resources [user] [vhost]`
+ - [user] : just a name , not full describe name@xmpp , pick up the `name`.
+ - [vhost] : it is a `vhost` name
