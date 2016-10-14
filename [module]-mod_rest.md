@@ -15,8 +15,8 @@
 
 - 取得目前所有連線用戶
 
-    `curl -X POST http://xmpp-stg.orbweb.me:5280/rest -d "--auth admin xmpp-stg.orbweb.me kloudian53774720 connected_users"`
+    `curl -X POST http://{host}:{port}/rest -d "--auth admin {host} {password} connected_users"`
 
 - 取得目前
 
-    `curl -X POST http://xmpp-stg.orbweb.me:5280/rest -d "--auth admin xmpp-stg.orbweb.me kloudian53774720 user_resources 1728 xmpp-stg.orbweb.me"`
+    `curl -X POST http://{host}:{port}/rest -d "--auth admin {host} {password} user_resources {user} {host}"`
