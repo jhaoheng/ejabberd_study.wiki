@@ -1,17 +1,22 @@
-針對每個註冊用戶
-判斷該用戶是否註冊、登入
-無法判斷用戶到底從哪些裝置登入
+## readme
 
-ex : 
-- user_1
- - login from android
- - login from ios
- - login from browser
+- 來源 : <https://github.com/processone/ejabberd-contrib/tree/master/mod_rest>
+- 目前設定可使用的指令 : 請參考 安裝後的設定檔
 
-只能根據 post message 判斷該用戶是否可以收到訊息
-https://github.com/processone/ejabberd-contrib/tree/master/mod_rest
+## rest api 範例
 
-> This is an ejabberd module that adds an HTTP handler that allows HTTP
-clients to literally post arbitrary message stanzas to ejabberd. Those
-stanzas then get shoved through ejabberd's router just like any other
-stanza.
+- 基本結構 : `curl -X POST http://{host}:{api-port}/rest -d "{auth} {cmd}"`
+   - {host} : xmpp-stg.orbweb.me
+   - {port} : 依照 api 對外開口不同，可查設定，目前是 5280
+   - {auth} : 這邊在說明中，寫的不是很清楚，也無法看到上線的 spec，目前的確是需要帶入此參數
+      - 格式 : --auth {user} {host} {password}
+   - {cmd} : 請參考 ./ejabberdctl 的資料
+
+
+- 取得目前所有連線用戶
+
+    `curl -X POST http://xmpp-stg.orbweb.me:5280/rest -d "--auth admin xmpp-stg.orbweb.me kloudian53774720 connected_users"`
+
+- 取得目前
+
+    `curl -X POST http://xmpp-stg.orbweb.me:5280/rest -d "--auth admin xmpp-stg.orbweb.me kloudian53774720 user_resources 1728 xmpp-stg.orbweb.me"`
