@@ -1,20 +1,13 @@
-## ENV
+# install
 
-- osx 10.11
+- [下載 source] : <https://www.process-one.net/en/ejabberd/archive>
+- [os x](installosx)
 
-## DL version
+# client
 
-<https://www.process-one.net/en/ejabberd/downloads/>
+- [os x](clientosx)
 
-## module
+# ejabberd plusing TEST
 
-- update module spec : `ejabberdctl modules_update_specs`
-- list module : `ejabberdctl modules_available`
-- install module : `ejabberdctl module_install <module>`
-- check installed : `ejabberdctl modules_installed`
-
-## check user resource
-
-- `ejabberdctl user_resources [user] [vhost]`
- - [user] : just a name , not full describe name@xmpp , pick up the `name`.
- - [vhost] : it is a `vhost` name
+- [module mod_rest](modrest)
+- [module mod_webpresence](modwebpresence)
